@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded historical market data; reproduce with the downloader
+/data/historical_options/**/*.csv
+/data/historical_options/**/*.parquet
+/data/historical_options/**/*.zip
+/data/historical_options/**/*.partial

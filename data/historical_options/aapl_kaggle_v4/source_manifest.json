@@ -1,0 +1,12 @@
+{
+  "dataset": "kylegraupe/aapl-options-data-2016-2020",
+  "version": 4,
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/kylegraupe/aapl-options-data-2016-2020?datasetVersionNumber=4",
+  "sha256": "2772ca9a1c0d6852d56d0499624ccb421a1eda21e201c4e09fc8aa8b4c58380b",
+  "files": [
+    "aapl_2016_2020.csv",
+    "aapl_2021_2023.csv"
+  ],
+  "license_as_listed_by_publisher": "CC0: Public Domain",
+  "note": "Original CSVs preserved. One row contains both call and put fields. Not yet cleaned."
+}
