@@ -1,0 +1,17 @@
+{
+    "total_records": 2803327,
+    "solved_records": 2656923,
+    "solver_success_rate": 0.9477749117388018,
+    "status_counts": {
+        "solved": 2656923,
+        "outside_bs_bounds": 129951,
+        "invalid_inputs": 15829,
+        "not_bracketed": 624
+    },
+    "missing_risk_free_rate": 0,
+    "missing_dividend_yield": 15829,
+    "surface_candidate_records": 933786,
+    "surface_candidate_dates": 1813,
+    "mean_absolute_pricing_error": 1.6526482326981435e-12,
+    "maximum_absolute_pricing_error": 3.9250380723387934e-11
+}
