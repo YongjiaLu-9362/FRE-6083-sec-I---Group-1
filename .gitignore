@@ -222,17 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Downloaded historical market data; reproduce with the downloader
-/data/historical_options/**/*.csv
-/data/historical_options/**/*.parquet
-/data/historical_options/**/*.zip
-/data/historical_options/**/*.partial
-
-# macOS system files
-.DS_Store
-
-# Local IDE settings
-.vscode/
-
-# Generated datasets
-data/processed/
+# Large historical data files (exceeds GitHub 100MB limit)
+data/historical_options/aapl_kaggle_v4/*.csv
+data/historical_options/aapl_kaggle_v4/*.zip

@@ -1,0 +1,40 @@
+{
+  "symbol": "AAPL",
+  "retrieved_at_utc": "2026-12-10T15:01:11.428676+00:00",
+  "yfinance_version": "1.8.0",
+  "errors": [],
+  "prices": {
+    "rows": 2095,
+    "first_date": "2015-01-02 00:00:00-05:00",
+    "last_date": "2023-04-28 00:00:00-04:00",
+    "duplicate_dates": 0,
+    "missing_ohlcv": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "dividend_events": 33,
+    "split_events": 1,
+    "note": "auto_adjust=False retains Yahoo split-adjusted prices and Adj Close; adjusted OHLC uses Adj Close/Close."
+  },
+  "options": {
+    "rows": 2813,
+    "available_expirations": 22,
+    "downloaded_expirations": 22,
+    "first_expiration": "2026-12-11",
+    "last_expiration": "2029-01-19",
+    "calls": 1469,
+    "puts": 1344,
+    "duplicate_contracts": 0,
+    "missing_bid_ask": {
+      "bid": 0,
+      "ask": 0
+    },
+    "zero_bid": 470,
+    "positive_uncrossed_quotes": 2342,
+    "latest_last_trade": "2026-12-10 14:46:09+00:00",
+    "note": "Snapshot returned by Yahoo, not historical option chains; vendor IV is not independently calculated."
+  }
+}
