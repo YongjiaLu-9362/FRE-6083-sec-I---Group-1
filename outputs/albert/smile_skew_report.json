@@ -1,0 +1,25 @@
+{
+    "low_regime_threshold": 0.21439968028312056,
+    "high_regime_threshold": 0.32114273532878557,
+    "total_atm_iv_dates": 1813,
+    "smile_records": 223544,
+    "smile_dates": 1813,
+    "valid_skew_dates": 1578,
+    "valid_curvature_dates": 1578,
+    "main_complete_metric_dates": 1516,
+    "complete_average_smile_dates": 1516,
+    "regime_counts": {
+        "Normal": 921,
+        "High": 454,
+        "Low": 438
+    },
+    "target_maturities": [
+        30,
+        60,
+        90,
+        180
+    ],
+    "max_log_strike_gap": 0.1,
+    "max_maturity_gap_days": 60,
+    "extrapolation": false
+}
