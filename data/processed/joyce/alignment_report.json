@@ -1,0 +1,48 @@
+{
+  "rows": 1813,
+  "start": "2016-01-04",
+  "end": "2023-03-31",
+  "sample_counts": {
+    "main": 1751,
+    "validation": 62
+  },
+  "missing_volatility": {
+    "atm_iv_30d": 0,
+    "hv_21": 0,
+    "hv_63": 0,
+    "hv_252": 0,
+    "ewma_vol": 0
+  },
+  "stock_dates_without_iv": [
+    "2016-04-18",
+    "2017-09-27",
+    "2019-03-01",
+    "2020-06-18",
+    "2020-09-29",
+    "2020-11-27",
+    "2020-12-24",
+    "2022-05-11",
+    "2022-06-17",
+    "2022-06-24",
+    "2022-12-16"
+  ],
+  "stock_start": "2014-12-01",
+  "stock_end": "2023-05-31",
+  "max_abs_difference_vs_original_member1": {
+    "hv_21": 3.269095371793984e-06,
+    "hv_63": 1.6449418700492657e-06,
+    "hv_252": 5.859534853436266e-07,
+    "ewma_vol": 0.005003997884287792
+  },
+  "conventions": {
+    "annualization": 252,
+    "units": "decimal",
+    "hv_ddof": 1,
+    "ewma_lambda": 0.94,
+    "information_cutoff": "close of date t; HV includes return at t; forecast target must start after t",
+    "iv_horizon": "30 calendar days; NOT automatically equivalent to 21 trading days",
+    "missing_iv": "No filling or interpolation across missing quote dates",
+    "price_basis": "Adjusted Close for returns. Albert stock_price retained in original option quote basis; do not compare levels directly.",
+    "scope": "Date alignment only; not an independent validation of the IV solver or a forecast backtest"
+  }
+}

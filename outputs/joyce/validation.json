@@ -1,0 +1,10 @@
+{
+  "rows": 1813,
+  "targets_nonmissing": true,
+  "return_counts_min": 17,
+  "return_counts_max": 22,
+  "test_rows": 748,
+  "validation_rows": 62,
+  "target_excludes_origin_return": true,
+  "training_labels_purged": true
+}

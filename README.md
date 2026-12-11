@@ -109,3 +109,27 @@ Once a source is chosen, Member 2 can filter crossed/zero/stale quotes, use `(bi
 To save a **current one-day sample** of listed AAPL option chains for Member 2's initial surface work, run `python current_option_chain.py`. It records the retrieval timestamp, expiration, and option type. It is not a substitute for historical quotes, and `lastTradeDate` is the last trade time rather than the quote observation time.
 
 Sources: [NYU WRDS FAQ](https://guides.nyu.edu/wrds/faqs), [Cboe Option EOD Summary](https://datashop.cboe.com/option-eod-summary), [OptionMetrics data description](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/optionmetrics/), [yfinance option-chain implementation](https://github.com/ranaroussi/yfinance/blob/main/yfinance/ticker.py).
+
+## Member 3: aligned IV and historical volatility
+
+Run `python scripts/align_member3.py` from the configured Python environment. It reuses the stock-price cache; `--refresh-prices` downloads it again.
+
+Main input for Member 3: `data/processed/joyce/aapl_iv_hv_aligned.csv`.
+It contains 1,813 matched dates from 2016-01-04 through 2023-03-31: 1,751 main-sample dates in 2016–2022 and 62 validation dates in Q1 2023. Original Member 1 and Member 2 files remain unchanged.
+
+The price cache in `data/raw/joyce/` spans 2014-12-01 through 2023-05-31, supplying a 252-return warm-up and a buffer for future realized-volatility labels. Rolling sample standard deviations and zero-mean EWMA (lambda 0.94) follow Member 1's formulas. EWMA differs initially from the original output because it is initialized using earlier history; small rolling-HV differences can arise from refreshed adjusted prices.
+
+All volatility columns are annualized decimals. Estimates dated t use returns through the close of t, so future forecast labels must begin after t. Albert's `atm_iv_30d` targets 30 CALENDAR days; a 21-trading-day realized-volatility target is only an approximation and requires explicit treatment. Retained `stock_price` is in the original option quote price basis, while `adjusted_close` is for returns; do not mix these price levels for option valuation.
+
+There are 11 stock dates without a corresponding IV observation, listed in `data/processed/joyce/stock_dates_without_iv.csv`. These are excluded, not forward-filled. `alignment_report.json` records coverage and checks. The full stock/HV history is retained in `aapl_hv_with_warmup.csv`; calculate future returns on this full trading-date series rather than on the IV-filtered rows. Date alignment does not independently validate Member 2's IV model or complete Member 3's forecasting analysis.
+
+## Member 3: forecasting results
+
+Create an isolated environment and install `requirements-member3.txt`, then run:
+
+```bash
+python scripts/align_member3.py
+python scripts/member3_forecasting.py
+```
+
+Read `outputs/joyce/member3_report.md` for methods, results and a four-slide presentation outline. The main comparison dataset includes ex-post future RV and must NOT be supplied directly as a trading signal. Give Member 4 `outputs/joyce/member4_forecast_handoff.csv` instead. Figures (PNG/PDF) are under `figures/joyce/`. No profitability claims or Member 4 backtests are included.
