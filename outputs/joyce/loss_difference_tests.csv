@@ -1,0 +1,3 @@
+period,comparison,mean_loss_difference,hac_pvalue,n
+test_2020_2022,raw IV MSE minus raw HV21 MSE,-0.010596521575825132,0.12044976151161452,748
+validation_2023Q1,raw IV MSE minus raw HV21 MSE,0.0044566458702022865,2.810434310175627e-06,62

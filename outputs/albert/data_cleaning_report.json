@@ -1,0 +1,25 @@
+{
+    "initial_quote_records": 3127030,
+    "removed_missing_required_fields": 2828,
+    "removed_nonfinite_values": 0,
+    "removed_invalid_stock_or_strike": 0,
+    "removed_expired_contracts": 47758,
+    "removed_nonpositive_bid": 270197,
+    "removed_crossed_quotes": 2920,
+    "removed_exact_duplicates": 0,
+    "conflicting_key_records": 0,
+    "final_quote_records": 2803327,
+    "retention_rate": 0.8964822851075941,
+    "first_date": "2016-01-04 00:00:00",
+    "last_date": "2023-03-31 00:00:00",
+    "unique_dates": 1823,
+    "option_type_counts": {
+        "call": 1416510,
+        "put": 1386817
+    },
+    "sample_counts": {
+        "main": 2673568,
+        "validation": 129759
+    },
+    "missing_vendor_iv": 192551
+}
